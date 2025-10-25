@@ -1,2 +1,2 @@
 # hello-world
-Hellow world repo
+Hello world repo
